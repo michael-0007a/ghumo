@@ -120,8 +120,8 @@ export default function AboutPage() {
               />
               <div className="space-y-6 text-gray-600 leading-relaxed">
                 <p>
-                  The idea for AI-Powered Itinerary Planner was born from a simple frustration: 
-                  planning a trip was taking longer than the trip itself. We spent countless hours 
+                  The idea for Ghumo was born from a simple frustration:
+                  planning a trip was taking longer than the trip itself. We spent countless hours
                   researching destinations, comparing prices, and trying to piece together the perfect itinerary.
                 </p>
                 <p>
@@ -129,8 +129,8 @@ export default function AboutPage() {
                   travel planning remained stuck in the past. That's when we decided to change everything.
                 </p>
                 <p>
-                  Today, our AI-powered platform helps travelers around the world discover amazing 
-                  destinations, create personalized itineraries, and make the most of every journey. 
+                  Today, Ghumo helps travelers around the world discover amazing
+                  destinations, create personalized itineraries, and make the most of every journey.
                   We're not just building a tool – we're building the future of travel.
                 </p>
               </div>

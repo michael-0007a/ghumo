@@ -10,26 +10,23 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'),
-  title: 'AI-Powered Itinerary Planner | Your Smart Travel Companion',
-  description: 'Plan less, explore more with our AI-powered travel itinerary planner. Get personalized day-by-day itineraries, smart budgeting, and real-time adaptations.',
-  keywords: ['travel', 'itinerary', 'AI', 'planner', 'tourism', 'vacation', 'trip planning'],
-  authors: [{ name: 'AI Itinerary Planner Team' }],
+  title: 'Ghumo | Your Smart Travel Companion',
+  description: 'Plan less, explore more with Ghumo – AI that builds personalized day-by-day travel itineraries, smart budgets, and contextual tips.',
+  keywords: ['ghumo', 'travel', 'itinerary', 'AI', 'planner', 'vacation', 'trip planning'],
+  authors: [{ name: 'Ghumo Team' }],
   openGraph: {
-    title: 'AI-Powered Itinerary Planner',
-    description: 'Your smart travel companion that uses AI to create personalized itineraries.',
+    title: 'Ghumo – AI Travel Planner',
+    description: 'Ghumo creates intelligent, personalized itineraries so you can explore more.',
     type: 'website',
     locale: 'en_US',
     url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI-Powered Itinerary Planner',
-    description: 'Your smart travel companion that uses AI to create personalized itineraries.',
+    title: 'Ghumo – AI Travel Planner',
+    description: 'Ghumo creates intelligent, personalized itineraries so you can explore more.',
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
 }
 
 export default function RootLayout({

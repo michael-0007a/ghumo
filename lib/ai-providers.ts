@@ -57,7 +57,7 @@ export async function generateWithOpenRouter(
       'Content-Type': 'application/json',
       'Authorization': `Bearer ${key}`,
       'HTTP-Referer': process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
-      'X-Title': 'AI Itinerary Planner'
+      'X-Title': 'Ghumo'
     },
     body: JSON.stringify({
       model: model,
@@ -101,4 +101,3 @@ export async function generateWithOpenRouter(
   console.log('✅ Response received:', content.length, 'characters')
   return content
 }
-

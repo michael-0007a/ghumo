@@ -147,7 +147,7 @@ export default function PlannerPage() {
               className="mb-6"
             >
               <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-4">
-                AI-Powered Itinerary Planner
+                Ghumo – AI Travel Planner
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Create personalized travel itineraries powered by advanced AI. 

@@ -55,7 +55,7 @@ export function Navbar() {
               <Plane className="w-5 h-5 text-white" />
             </div>
             <span className="text-xl font-bold gradient-text">
-              AI Itinerary Planner
+              Ghumo
             </span>
           </Link>
 
